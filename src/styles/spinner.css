@@ -1,1 +1,19 @@
-@keyframes logiran-arc-rotate{100%{transform:rotate(360deg)}}@keyframes logiran-arc-dash{0%{stroke-dasharray:1,150;stroke-dashoffset:0}50%{stroke-dasharray:90,150;stroke-dashoffset:-35}100%{stroke-dasharray:90,150;stroke-dashoffset:-124}}.logiran-arc-spinner{animation:logiran-arc-rotate 1.4s linear infinite}.logiran-arc-circle{stroke-linecap:round;animation:logiran-arc-dash 1.4s ease-in-out infinite}@keyframes logiran-dot-pulse{0%,80%,100%{opacity:.22;transform:scale(.72)}40%{opacity:1;transform:scale(1.12)}}.logiran-dot{animation:logiran-dot-pulse 1s ease-in-out infinite}@keyframes logiran-pin-turn{from{transform:perspective(600px) rotateY(0)}to{transform:perspective(600px) rotateY(360deg)}}.logiran-pin-turn{transform-style:preserve-3d;animation:logiran-pin-turn 4.8s linear infinite}@keyframes logiran-split-open{0%,100%{stroke-dasharray:0 1;stroke-dashoffset:0}50%{stroke-dasharray:.43 .14 .43 0;stroke-dashoffset:-.07}}.logiran-split-arc{animation:logiran-split-open 2.8s ease-in-out infinite}@media(prefers-reduced-motion:reduce){.logiran-arc-spinner,.logiran-arc-circle,.logiran-pin-turn,.logiran-dot,.logiran-split-arc{animation-duration:3s!important}}
+@keyframes logiran-arc-rotate {
+  to { transform: rotate(360deg); }
+}
+@keyframes logiran-arc-dash {
+  0% { stroke-dasharray: 1, 150; stroke-dashoffset: 0; }
+  50% { stroke-dasharray: 90, 150; stroke-dashoffset: -35; }
+  100% { stroke-dasharray: 90, 150; stroke-dashoffset: -124; }
+}
+@keyframes logiran-pin-turn {
+  0%, 100% { transform: perspective(420px) rotateY(0deg); }
+  50% { transform: perspective(420px) rotateY(180deg); }
+}
+.logiran-arc-spinner { animation: logiran-arc-rotate 1.4s linear infinite; }
+.logiran-arc-circle { stroke-linecap: round; animation: logiran-arc-dash 1.4s ease-in-out infinite; }
+.logiran-pin-turn { transform-style: preserve-3d; backface-visibility: visible; animation: logiran-pin-turn 3.8s ease-in-out infinite; }
+.logiran-spinner-dots { animation: logiran-arc-rotate 2.4s linear infinite; }
+@media (prefers-reduced-motion: reduce) {
+  .logiran-arc-spinner, .logiran-arc-circle, .logiran-pin-turn, .logiran-spinner-dots { animation-duration: 8s; }
+}
