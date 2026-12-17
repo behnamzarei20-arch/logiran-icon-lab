@@ -97,7 +97,7 @@ else if(ringMode==='pulse'||ringMode==='breathe'){
  circle.style.strokeDasharray='1';circle.style.strokeDashoffset='0';svg.style.animation='ringPulse '+(ringMode==='pulse'?'1.5':'3.2')+'s ease-in-out infinite';
 }
 if(gapModes[ringMode]){}else if(ringMode==='trace'||ringMode==='grow'||ringMode==='comet'||ringMode==='spinner'||ringMode==='chase'||ringMode==='radar'||ringMode==='segments'){dyn.textContent='@keyframes userRing{'+frames+'}';circle.style.animation='none';if(ringMode==='trace'||ringMode==='grow'||ringMode==='comet'){void circle.getBoundingClientRect();circle.style.animation='userRing '+(ringMode==='comet'?2.6:total)+'s '+(ringMode==='comet'?'ease-in-out infinite':'linear infinite');}}
-else{dyn.textContent='';}
+else if(!['arc2','split','sweep','hinge','orbit2','wave','stagger','flip','doublegap','comet2'].includes(ringMode)){dyn.textContent='';}
 if(ringMode==='spinner'||ringMode==='chase'||ringMode==='radar'||ringMode==='segments'){circle.style.animation='userRing '+(ringMode==='spinner'?Math.max(1.8,v[6]+v[7]):ringMode==='radar'?3.4:ringMode==='segments'?7.5:2.6)+'s linear infinite';}
 
 }
