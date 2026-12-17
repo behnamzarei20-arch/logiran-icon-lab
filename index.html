@@ -34,7 +34,7 @@ const lab=document.getElementById('lab'),pin=document.querySelector('.pin'),ring
 const defaults=[5,1,68,4,100,156,1.4,1,.25,0],ids=defaults.map((_,i)=>'s'+(i+1));
 const fmt=n=>String(n).replace(/\\d/g,d=>'۰۱۲۳۴۵۶۷۸۹'[+d]);
 const anim=document.createElement('style');
-anim.textContent='@keyframes logiranMaterialRotate{to{transform:rotate(360deg)}}@keyframes logiranMaterialDash{0%{stroke-dasharray:.01 1;stroke-dashoffset:0}50%{stroke-dasharray:.72 1;stroke-dashoffset:-.18}100%{stroke-dasharray:.72 1;stroke-dashoffset:-.99}}';
+anim.textContent='@keyframes logiranMaterialRotate{from{transform:rotate(var(--start-angle,0deg))}to{transform:rotate(calc(var(--start-angle,0deg) + 360deg))}}@keyframes logiranMaterialDash{0%{stroke-dasharray:.01 1;stroke-dashoffset:0}50%{stroke-dasharray:.72 1;stroke-dashoffset:-.18}100%{stroke-dasharray:.72 1;stroke-dashoffset:-.99}}';
 document.head.appendChild(anim);circle2.style.display='none';
 function apply(){
  const v=ids.map(id=>+document.getElementById(id).value);
@@ -43,7 +43,7 @@ function apply(){
  pin.style.width=(72*v[4]/100)+'px';pin.style.height=(104*v[4]/100)+'px';pin.style.left=(160-36*v[4]/100)+'px';pin.style.top=(164-52*v[4]/100)+'px';
  ring.style.width=v[5]+'px';ring.style.height=v[5]+'px';ring.style.left=(160-v[5]/2)+'px';ring.style.top=(223-v[5]/2)+'px';ring.style.transform='rotateX('+v[2]+'deg) rotateZ(-10deg)';
  circle.style.strokeWidth=v[3];circle.style.opacity=String(Math.max(.12,Math.min(1,v[7])));
- svg.style.animationDuration=v[6]+'s';circle.style.animationDuration=v[6]+'s';svg.style.animationDelay='-'+v[8]+'s';svg.style.transform='rotate('+v[9]+'deg)';
+ svg.style.animationDuration=v[6]+'s';circle.style.animationDuration=v[6]+'s';svg.style.animationDelay='-'+v[8]+'s';svg.style.setProperty('--start-angle',v[9]+'deg');
 }
 ids.forEach(id=>document.getElementById(id).addEventListener('input',apply));
 document.querySelectorAll('[data-style]').forEach(b=>b.addEventListener('click',()=>{lab.className=b.dataset.style;document.querySelectorAll('[data-style]').forEach(x=>x.classList.toggle('active',x===b));}));
