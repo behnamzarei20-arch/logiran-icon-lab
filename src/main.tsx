@@ -1,0 +1,1 @@
+import React from "react";import ReactDOM from "react-dom/client";import {SpinnerUsageExample} from "./examples/SpinnerUsageExample";import "./index.css";import "./styles/spinner.css";ReactDOM.createRoot(document.getElementById("root")!).render(<React.StrictMode><SpinnerUsageExample/></React.StrictMode>);
