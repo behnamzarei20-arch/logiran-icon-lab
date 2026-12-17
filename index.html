@@ -1,117 +1,14 @@
 <!doctype html>
 <html lang="fa" dir="rtl">
-<head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#f8f6f0"><meta name="description" content="آزمایشگاه تعاملی آیکون‌های LOGIRAN">
-<link rel="manifest" href="./manifest.webmanifest"><title>LOGIRAN | Icon Lab</title>
-<style>
-:root{font-family:Tahoma,Arial,sans-serif;color:#302b20;background:#f8f7f3}*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 50% 25%,#fff,#f8f6f0 72%)}main{width:min(980px,100%);margin:auto;padding:24px 16px 48px}header{display:flex;justify-content:space-between;align-items:center}.brand{font-weight:900;letter-spacing:2px;color:#a4772d}.tag{font-size:12px;color:#8c7854;border:1px solid #e8dcc2;border-radius:30px;padding:7px 12px}h1{font-size:clamp(23px,4vw,32px);margin:26px 0 8px}.intro{font-size:14px;line-height:1.9;color:#817968;max-width:720px}.card{margin-top:20px;padding:18px;border:1px solid #e9e3d6;border-radius:22px;background:#ffffffd9;box-shadow:0 18px 60px #6d50100b}.styles,.ring-modes{display:flex;gap:8px;flex-wrap:wrap}.ring-modes{margin-top:14px}.ring-modes button{border:1px solid #e4d7bb;background:#fff;color:#684c1c;border-radius:20px;padding:8px 12px;font:inherit;font-size:12px;cursor:pointer}.ring-modes button.active{background:#eee3cd;border-color:#bd8c38;color:#51380f}.mode-note{font-size:12px;color:#817968;line-height:1.8;margin:9px 3px 0}.styles button,.actions button{border:1px solid #e4d7bb;background:#fffaf0;color:#684c1c;border-radius:24px;padding:9px 14px;font:inherit;font-size:12px;cursor:pointer}.styles button.active,.actions .primary{background:#b98734;color:#fff;border-color:#b98734}.stage{height:350px;border-radius:17px;background:radial-gradient(ellipse at 50% 73%,#d6a64b18,transparent 52%),linear-gradient(#fff,#fbfaf7);display:grid;place-items:center;overflow:hidden;margin-top:14px}.scene{width:320px;height:300px;position:relative}.ring{position:absolute;width:156px;height:156px;left:82px;top:145px;transform-style:preserve-3d;transform:rotateX(68deg) rotateZ(-10deg)}.ring svg{width:100%;height:100%;overflow:visible}.ring circle{fill:none;stroke:#bd8c38;stroke-width:4;stroke-linecap:round;stroke-dasharray:0 1}.pin{position:absolute;width:72px;height:104px;left:124px;top:112px;transform-origin:50% 82%;}.pin svg{width:100%;height:100%;overflow:visible}.caption{text-align:center;margin:14px 0 0;font-weight:700;font-size:15px}.hint{text-align:center;color:#8d8577;font-size:12px;margin-top:7px}.controls{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px 24px;margin-top:22px}.control{display:grid;gap:7px;font-size:12px;color:#766a55}.control strong{display:flex;justify-content:space-between;color:#4a3c24;font-size:12px}.control input{width:100%;accent-color:#bd8c38}.actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:20px}.actions button{font-size:13px}.paused *{animation-play-state:paused!important}.metal .pin path,.metal .pin circle{stroke:#a77b32;stroke-width:3}.minimal .pin path,.minimal .pin circle{stroke:#6f7778;stroke-width:3}.tech .pin path,.tech .pin circle{stroke:#b98734;stroke-width:5}.metal .ring circle{stroke:#c49a50}.minimal .ring circle{stroke:#778487;stroke-width:2.5}.tech .ring circle{stroke:#c28a2f;stroke-width:5}.pin.spin{transform-style:preserve-3d;backface-visibility:visible;animation:spin var(--pin-duration,5s) linear infinite}.ring circle{stroke-dasharray:1;stroke-dashoffset:1}.ring svg{transform:rotate(var(--start-angle,0deg))}.secondary-orbit{opacity:0;stroke:#e1bd79;stroke-width:2.5;stroke-dasharray:.38 .62;stroke-dashoffset:.12}.ring-modes button{white-space:nowrap}.paused .pin.spin,.paused .ring circle,.paused .ring svg{animation-play-state:paused}@keyframes spinRing{to{transform:rotate(360deg)}}@keyframes ringPulse{0%,100%{opacity:.35;transform:scale(.88)}50%{opacity:1;transform:scale(1.04)}}@keyframes ringFade{0%,100%{opacity:.35}50%{opacity:1}}@keyframes spin{to{transform:perspective(500px) rotateY(360deg)}}footer{font-size:12px;color:#928a7b;line-height:1.9;margin:14px 4px}@media(max-width:600px){main{padding:18px 12px}.controls{grid-template-columns:1fr}.stage{height:320px}}
-
-/* Added modern LOGIRAN loading previews while preserving the classic lab */\n@keyframes preserved22{0%,100%{stroke-dasharray:0 1;stroke-dashoffset:0}50%{stroke-dasharray:.43 .14 .43 0;stroke-dashoffset:-.07}}.preserved22{animation:preserved22 2.8s ease-in-out infinite}
-.new-loaders{margin-top:20px;padding:18px;border:1px solid #e9e3d6;border-radius:22px;background:#ffffffd9;box-shadow:0 18px 60px #6d50100b}
-.new-loaders h2{font-size:17px;margin:0 0 8px;color:#6b4c1b}.new-loaders .sub{font-size:12px;color:#817968;line-height:1.9;margin:0 0 16px}
-.loader-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
-.loader-tile{min-height:145px;border:1px solid #eee6d8;border-radius:16px;background:linear-gradient(180deg,#fff,#fbf8f1);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;padding:14px}
-.loader-tile b{font-size:13px;color:#684c1c}.loader-tile small{font-size:11px;color:#928a7b;text-align:center;line-height:1.7}
-.new-ring{width:38px;height:38px;border:3px solid #e9dfcd;border-top-color:#b98734;border-radius:50%;animation:newSpin .9s linear infinite}
-.new-arc{width:40px;height:40px;border:4px solid #e9dfcd;border-right-color:transparent;border-top-color:#b98734;border-radius:50%;animation:newSpin .8s cubic-bezier(.5,.1,.5,.9) infinite}
-.new-dots{display:flex;align-items:center;gap:5px;height:38px}.new-dots i{width:8px;height:8px;border-radius:50%;background:#b98734;animation:newDot .9s ease-in-out infinite}.new-dots i:nth-child(2){animation-delay:.15s}.new-dots i:nth-child(3){animation-delay:.3s}
-.new-demo-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
-.new-demo-actions button{border:1px solid #e4d7bb;background:#fffaf0;color:#684c1c;border-radius:24px;padding:10px 16px;font:inherit;font-size:12px;cursor:pointer}
-.new-demo-actions button.primary{background:#b98734;color:#fff;border-color:#b98734}
-.new-demo-actions button:disabled{opacity:.7;cursor:wait}
-.demo-overlay{display:none;position:fixed;inset:0;z-index:20;background:#fffdf0eF;backdrop-filter:blur(3px);align-items:center;justify-content:center;flex-direction:column;gap:14px;color:#684c1c;font-size:14px}
-.demo-overlay.visible{display:flex}
-.demo-overlay .new-arc{width:48px;height:48px}
-@keyframes newSpin{to{transform:rotate(360deg)}}@keyframes newDot{0%,60%,100%{transform:translateY(0);opacity:.45}30%{transform:translateY(-8px);opacity:1}}
-@media(max-width:600px){.loader-grid{grid-template-columns:1fr}.loader-tile{min-height:115px}}
-</style></head>
-<body><main id="lab" class="metal">
-<header><div class="brand">LOGIRAN</div><div class="tag">آزمایشگاه مستقل پیش‌نمایش</div></header>
-<h1>آزمایشگاه حرکت آیکون‌ها</h1><p class="intro">سه برداشت بصری از آیکون جستجوی اطراف. سبک و حرکت را تنظیم کن؛ این محیط فقط برای بررسی و تأیید است و به حساب کاربری یا داده‌های اپ متصل نیست.</p>
-<section class="card">
-<div class="styles" role="group" aria-label="سبک آیکون"><button class="active" data-style="metal">فلزی ظریف</button><button data-style="minimal">مینیمال</button><button data-style="tech">تکنولوژیک</button></div>
-<div class="ring-modes" role="group" aria-label="ده نمونه آماده حرکت حلقه"><button class="active" data-ring="trace">۱. رسم پیوسته</button><button data-ring="grow">۲. بازشدن دوطرفه</button><button data-ring="spinner">۳. قوس چرخان</button><button data-ring="pulse">۴. تپش حلقه</button><button data-ring="segments">۵. قطعه‌ای چرخان</button><button data-ring="dual">۶. دو قوس متقابل</button><button data-ring="radar">۷. جاروب راداری</button><button data-ring="chase">۸. نقطه دنبال‌کننده</button><button data-ring="comet">۹. دنباله نورانی</button><button data-ring="breathe">۱۰. تنفس نرم</button><button data-ring="gapA">۱۱. شکاف باریک</button><button data-ring="gapB">۱۲. شکاف متوسط</button><button data-ring="gapC">۱۳. شکاف باز</button><button data-ring="drift">۱۴. چرخش تدریجی</button><button data-ring="random">۱۵. شروع متغیر</button><button data-ring="slow">۱۶. مکث و حرکت</button><button data-ring="smooth">۱۷. محوشدن نرم</button><button data-ring="quick">۱۸. بازسازی سریع</button><button data-ring="reverse">۱۹. چرخش معکوس</button><button data-ring="orbit">۲۰. چرخش پله‌ای</button></div><div class="mode-note" id="modeNote">نمونه‌های آماده و رایج انیمیشن حلقه را انتخاب کن؛ هرکدام حرکت متفاوتی دارند.</div><div class="stage"><div class="scene"><div class="ring"><svg viewBox="0 0 100 100"><circle id="orbitPath" pathLength="1" cx="50" cy="50" r="46"/><circle id="orbitPath2" pathLength="1" cx="50" cy="50" r="39" class="secondary-orbit"/></svg></div>
-<div class="pin spin"><svg viewBox="0 0 80 110"><path d="M40 4C20 4 7 19 7 40c0 25 33 63 33 63s33-38 33-63C73 19 60 4 40 4Z" fill="none" stroke="#bd8c38" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="40" cy="39" r="12" fill="none" stroke="#bd8c38" stroke-width="3.5"/></svg></div></div></div>
-<div class="caption">در حال جستجوی بارهای اطراف شما</div><div class="hint">حلقه از صفر کامل می‌شود و در همان جهت محو می‌شود؛ پین پیوسته می‌چرخد.</div>
-<div class="controls">
-<label class="control"><strong><span>۱. سرعت چرخش پین</span><output id="v1">۵ ثانیه</output></strong><input id="s1" type="range" min="2" max="12" step=".5" value="5"></label>
-<label class="control"><strong><span>۲. جهت چرخش</span><output id="v2">ساعت‌گرد</output></strong><input id="s2" type="range" min="0" max="1" step="1" value="1"></label>
-<label class="control"><strong><span>۳. زاویه دید حلقه</span><output id="v3">۱۰۰°</output></strong><input id="s3" type="range" min="45" max="100" value="100"></label>
-<label class="control"><strong><span>۴. ضخامت خطوط</span><output id="v4">۴</output></strong><input id="s4" type="range" min="1.5" max="7" step=".5" value="4"></label>
-<label class="control"><strong><span>۵. مقیاس آیکون</span><output id="v5">۱۰۰٪</output></strong><input id="s5" type="range" min="65" max="140" value="100"></label>
-<label class="control"><strong><span>۶. قطر حلقه</span><output id="v6">۱۵۶px</output></strong><input id="s6" type="range" min="100" max="210" value="156"></label>
-<label class="control"><strong><span>۷. مدت رسم حلقه</span><output id="v7">۲٫۴ ثانیه</output></strong><input id="s7" type="range" min="1" max="6" step=".2" value="2.4"></label>
-<label class="control"><strong><span>۸. مدت محو حلقه</span><output id="v8">۱٫۲ ثانیه</output></strong><input id="s8" type="range" min=".3" max="4" step=".1" value="1.2"></label>
-<label class="control"><strong><span>۹. مکث بین چرخه‌ها</span><output id="v9">۰٫۵ ثانیه</output></strong><input id="s9" type="range" min="0" max="3" step=".1" value=".5"></label>
-<label class="control"><strong><span>۱۰. زاویه شروع حلقه</span><output id="v10">۰°</output></strong><input id="s10" type="range" min="0" max="359" value="0"></label>
-</div>
-<div class="actions"><button class="primary" id="pause">توقف حرکت</button><button id="reset">بازنشانی تنظیمات</button></div>
-</section>
-<section class="new-loaders" aria-label="مدل‌های جدید لودینگ">
-<h2>آیکون‌ها و لودینگ‌های جدید LOGIRAN</h2>
-<p class="sub">مدل‌های تازه را در همان محیط آزمایشگاه قبلی ببین و با نمونه‌های حلقه و پین بالا مقایسه کن. این بخش فقط پیش‌نمایش است.</p>
-<div class="loader-grid">\n<div class="loader-tile"><svg viewBox="0 0 100 100" width="44" height="44" role="img" aria-label="مدل ۲۲، بازشدن قوس از دو سر"><circle cx="50" cy="50" r="39" fill="none" stroke="#bd8c38" stroke-opacity=".16" stroke-width="5"/><circle class="preserved22" cx="50" cy="50" r="39" fill="none" stroke="#b98734" stroke-width="5" stroke-linecap="round" pathLength="1"/></svg><b>۲۲. بازشدن قوس از دو سر</b><small>مدل ۲۲ حفظ شده؛ قوس از دو انتها باز و بسته می‌شود.</small></div>
-<div class="loader-tile"><span class="new-ring" role="status" aria-label="لودینگ حلقه"></span><b>حلقه ساده</b><small>چرخش کامل و یکنواخت</small></div>
-<div class="loader-tile"><span class="new-arc" role="status" aria-label="لودینگ قوسی"></span><b>قوس متحرک</b><small>قوس باز با حرکت نرم</small></div>
-<div class="loader-tile"><span class="new-dots" role="status" aria-label="لودینگ نقطه‌ای"><i></i><i></i><i></i></span><b>نقطه‌ای</b><small>سه نقطه با تأخیر متوالی</small></div>
-</div>
-<div class="new-demo-actions">
-<button class="primary" id="newSaveBtn">نمایش دکمه در حالت ذخیره</button>
-<button id="newOverlayBtn">نمایش لودینگ تمام‌صفحه</button>
-</div>
-</section>
-<div class="demo-overlay" id="newDemoOverlay"><span class="new-arc"></span><strong>در حال بارگذاری پنل…</strong></div>
-<footer>پس از تأیید طرح، آیکون منتخب در اپ اصلی LOGIRAN پیاده‌سازی می‌شود. هیچ تغییری در اپ اصلی با این آزمایشگاه اعمال نمی‌شود.</footer></main>
-<script>
-const lab=document.getElementById('lab'),pin=document.querySelector('.pin'),ring=document.querySelector('.ring'),circle=document.querySelector('.ring circle');
-const defaults=[5,1,100,4,100,156,2.4,1.2,.5,0],ids=defaults.map((_,i)=>'s'+(i+1));let ringMode='trace';const modeNotes={trace:'رسم تدریجی یک مسیر کامل و سپس محوشدن آن؛ مناسب برای حس شکل‌گیری.',grow:'دو سر قوس از یک نقطه باز می‌شوند و هم‌زمان در دو جهت حرکت می‌کنند.',spinner:'یک قوس کوتاه دور حلقه می‌چرخد؛ الگوی کلاسیک نشانگر بارگذاری.',pulse:'کل حلقه با تغییر اندازه و شفافیت، آرام تپش می‌کند.',segments:'حلقه از قطعه‌های جدا تشکیل شده و پیوسته می‌چرخد.',dual:'دو قوس مستقل در جهت‌های مخالف حرکت می‌کنند.',radar:'نیم‌دایره مانند جاروب رادار دور مسیر می‌گردد.',chase:'یک بخش کوتاه حلقه حرکت می‌کند و حس دنبال‌کردن ایجاد می‌کند.',comet:'یک قوس با دنباله محو، مانند رد نور دور حلقه می‌چرخد.',breathe:'حلقه کامل با بزرگ و کوچک‌شدن بسیار نرم نفس می‌کشد.',gapA:'حلقه کامل می‌شود، سپس شکافی باریک باقی می‌ماند؛ شکاف کمی جابه‌جا شده و حلقه دوباره کامل می‌شود.',gapB:'همان چرخه با شکاف متوسط و حرکت زاویه‌ای محسوس‌تر؛ جای شکاف در هر دور تغییر می‌کند.',gapC:'بخش بیشتری از حلقه محو می‌شود و با چرخش کوتاه، دوباره از همان ناحیه ساخته می‌شود.',drift:'پس از محوشدن تا شکاف، حلقه چند درجه می‌چرخد و سپس بخش حذف‌شده دوباره رسم می‌شود.',random:'هر چرخه زاویه شروع تازه‌ای می‌گیرد؛ محل شکاف ثابت روی ساعت ۱۰ نمی‌ماند.',slow:'حلقه محو می‌شود، لحظه‌ای مکث می‌کند، کمی می‌چرخد و دوباره شکل می‌گیرد.',smooth:'حذف و رسم با شتاب‌گیری و کاهش سرعت نرم انجام می‌شود؛ بدون تغییر ضخامت.',quick:'بخش عمده حلقه باقی می‌ماند؛ شکاف سریع جابه‌جا و دوباره پر می‌شود.',reverse:'همان چرخه با جابه‌جایی زاویه در جهت مخالف اجرا می‌شود.',orbit:'پس از ایجاد شکاف، حلقه به‌اندازه‌ای کوتاه می‌چرخد و دوباره رسم می‌شود؛ حرکت به‌صورت پله‌های نرم.'};
-const gapModes={gapA:{gap:.07,step:18,erase:58,hold:63,draw:94,dir:1,ease:'linear'},gapB:{gap:.12,step:32,erase:52,hold:61,draw:95,dir:1,ease:'linear'},gapC:{gap:.19,step:46,erase:48,hold:57,draw:96,dir:1,ease:'ease-in-out'},drift:{gap:.11,step:28,erase:55,hold:66,draw:96,dir:1,ease:'ease-in-out'},random:{gap:.10,step:36,erase:54,hold:62,draw:96,dir:1,ease:'linear'},slow:{gap:.13,step:24,erase:48,hold:72,draw:97,dir:1,ease:'ease-in-out'},smooth:{gap:.09,step:22,erase:60,hold:66,draw:96,dir:1,ease:'cubic-bezier(.4,0,.2,1)'},quick:{gap:.06,step:52,erase:68,hold:73,draw:94,dir:1,ease:'ease-out'},reverse:{gap:.12,step:34,erase:54,hold:63,draw:96,dir:-1,ease:'ease-in-out'},orbit:{gap:.10,step:42,erase:52,hold:64,draw:96,dir:1,ease:'steps(8,end)'}};
-const fmt=n=>String(n).replace(/\d/g,d=>'۰۱۲۳۴۵۶۷۸۹'[+d]);
-function apply(){const v=ids.map(id=>+document.getElementById(id).value);document.getElementById('v1').textContent=fmt(v[0])+' ثانیه';document.getElementById('v2').textContent=v[1]?'ساعت‌گرد':'پادساعت‌گرد';document.getElementById('v3').textContent=fmt(v[2])+'°';document.getElementById('v4').textContent=fmt(v[3]);document.getElementById('v5').textContent=fmt(v[4])+'٪';document.getElementById('v6').textContent=fmt(v[5])+'px';document.getElementById('v7').textContent=fmt(v[6])+' ثانیه';document.getElementById('v8').textContent=fmt(v[7])+' ثانیه';document.getElementById('v9').textContent=fmt(v[8])+' ثانیه';document.getElementById('v10').textContent=fmt(v[9])+'°';
-pin.style.setProperty('--pin-duration',v[0]+'s');pin.style.animationDirection=v[1]?'normal':'reverse';pin.style.width=(72*v[4]/100)+'px';pin.style.height=(104*v[4]/100)+'px';pin.style.left=(160-36*v[4]/100)+'px';pin.style.top=(164-52*v[4]/100)+'px';ring.style.width=v[5]+'px';ring.style.height=v[5]+'px';ring.style.left=(160-v[5]/2)+'px';ring.style.top=(223-v[5]/2)+'px';ring.style.transform='rotateX('+v[2]+'deg) rotateZ(-10deg)';circle.style.strokeWidth=v[3];ring.style.setProperty('--start-angle',v[9]+'deg');
-const total=v[6]+v[7]+v[8],drawPct=v[6]/total*100,erasePct=(v[6]+v[7])/total*100,svg=ring.querySelector('svg'),circle2=document.getElementById('orbitPath2');
-let dyn=document.getElementById('dynamicMotion');if(!dyn){dyn=document.createElement('style');dyn.id='dynamicMotion';document.head.appendChild(dyn)}
-circle.style.animation='none';circle2.style.animation='none';svg.style.animation='none';circle2.style.opacity='0';circle.style.strokeDasharray='1';circle.style.strokeDashoffset='0';circle.style.opacity='1';
-let frames='';
-if(gapModes[ringMode]){
- const m=gapModes[ringMode],step=m.step*m.dir;
- circle.style.strokeDasharray=(1-m.gap)+' '+m.gap;circle.style.strokeDashoffset='0';
- const name='gapCycle';
- dyn.textContent='@keyframes '+name+'{0%{stroke-dasharray:1 0;stroke-dashoffset:0;opacity:1}'+m.erase+'%{stroke-dasharray:'+(1-m.gap)+' '+m.gap+';stroke-dashoffset:0;opacity:1}'+m.hold+'%{stroke-dasharray:'+(1-m.gap)+' '+m.gap+';stroke-dashoffset:0;opacity:1}'+m.draw+'%{stroke-dasharray:1 0;stroke-dashoffset:0;opacity:1}100%{stroke-dasharray:1 0;stroke-dashoffset:0;opacity:1}}@keyframes gapTurn{0%{transform:rotate(var(--start-angle,0deg))}'+m.hold+'%{transform:rotate(var(--start-angle,0deg))}'+m.draw+'%{transform:rotate(calc(var(--start-angle,0deg) + '+step+'deg))}100%{transform:rotate(calc(var(--start-angle,0deg) + '+step+'deg))}}';
- circle.style.animation=name+' '+total+'s '+m.ease+' infinite';
- svg.style.animation='gapTurn '+total+'s '+m.ease+' infinite';
- ring.style.setProperty('--step-angle',step+'deg');
-}
-
-if(ringMode==='trace'){frames='0%{stroke-dasharray:1;stroke-dashoffset:1;opacity:1}'+drawPct+'%{stroke-dasharray:1;stroke-dashoffset:0;opacity:1}'+erasePct+'%{stroke-dasharray:1;stroke-dashoffset:0;opacity:1}100%{stroke-dasharray:1;stroke-dashoffset:1;opacity:0}';circle.style.strokeDashoffset='1';}
-else if(ringMode==='grow'){frames='0%{stroke-dasharray:0 1;stroke-dashoffset:0;opacity:1}'+drawPct+'%{stroke-dasharray:1 0;stroke-dashoffset:-.5;opacity:1}'+erasePct+'%{stroke-dasharray:1 0;stroke-dashoffset:-.5;opacity:1}100%{stroke-dasharray:0 1;stroke-dashoffset:0;opacity:0}';circle.style.strokeDasharray='0 1';}
-else if(ringMode==='spinner'||ringMode==='chase'||ringMode==='comet'||ringMode==='radar'||ringMode==='segments'){
- const dash=ringMode==='spinner'?'.22 .78':ringMode==='chase'?'.11 .89':ringMode==='comet'?'.2 .8':ringMode==='radar'?'.5 .5':'.065 .035';
- circle.style.strokeDasharray=dash;circle.style.strokeDashoffset='0';
- frames=ringMode==='comet'?'0%,100%{opacity:.35}50%{opacity:1}':'0%,100%{opacity:.75}50%{opacity:1}';
- svg.style.animation='spinRing '+(ringMode==='spinner'?Math.max(1.8,v[6]+v[7]):ringMode==='radar'?3.4:ringMode==='segments'?7.5:2.6)+'s linear infinite';
-}
-else if(ringMode==='dual'){
- circle.style.strokeDasharray='.38 .62';circle.style.strokeDashoffset='0';circle2.style.opacity='.95';circle2.style.strokeDasharray='.38 .62';circle2.style.strokeDashoffset='.5';svg.style.animation='spinRing 5s linear infinite';circle2.style.animation='ringFade 1.8s ease-in-out infinite';
-}
-else if(ringMode==='pulse'||ringMode==='breathe'){
- circle.style.strokeDasharray='1';circle.style.strokeDashoffset='0';svg.style.animation='ringPulse '+(ringMode==='pulse'?'1.5':'3.2')+'s ease-in-out infinite';
-}
-if(gapModes[ringMode]){}else if(ringMode==='trace'||ringMode==='grow'||ringMode==='comet'||ringMode==='spinner'||ringMode==='chase'||ringMode==='radar'||ringMode==='segments'){dyn.textContent='@keyframes userRing{'+frames+'}';circle.style.animation='none';if(ringMode==='trace'||ringMode==='grow'||ringMode==='comet'){void circle.getBoundingClientRect();circle.style.animation='userRing '+(ringMode==='comet'?2.6:total)+'s '+(ringMode==='comet'?'ease-in-out infinite':'linear infinite');}}
-else{dyn.textContent='';}
-if(ringMode==='spinner'||ringMode==='chase'||ringMode==='radar'||ringMode==='segments'){circle.style.animation='userRing '+(ringMode==='spinner'?Math.max(1.8,v[6]+v[7]):ringMode==='radar'?3.4:ringMode==='segments'?7.5:2.6)+'s linear infinite';}
-
-}
-circle.addEventListener('animationiteration',()=>{if(ringMode==='trace'||ringMode==='grow'){const base=+document.getElementById('s10').value;ring.style.setProperty('--start-angle',((base+Math.floor(Math.random()*360))%360)+'deg')}else if(gapModes[ringMode]){const m=gapModes[ringMode],step=m.step*m.dir,base=parseFloat(getComputedStyle(ring).getPropertyValue('--start-angle'))||0;let next=base+step;if(ringMode==='random')next+=Math.round((Math.random()-.5)*90);ring.style.setProperty('--start-angle',((next%360)+360)%360+'deg')}});
-ids.forEach(id=>document.getElementById(id).addEventListener('input',apply));document.querySelectorAll('[data-ring]').forEach(b=>b.addEventListener('click',()=>{ringMode=b.dataset.ring;document.querySelectorAll('[data-ring]').forEach(x=>x.classList.toggle('active',x===b));document.getElementById('modeNote').textContent=modeNotes[ringMode];apply()}));
-document.querySelectorAll('[data-style]').forEach(b=>b.addEventListener('click',()=>{lab.className=b.dataset.style;document.querySelectorAll('[data-style]').forEach(x=>x.classList.toggle('active',x===b));}));
-let paused=false;document.getElementById('pause').onclick=()=>{paused=!paused;lab.classList.toggle('paused',paused);document.getElementById('pause').textContent=paused?'ادامه حرکت':'توقف حرکت'};
-document.getElementById('reset').onclick=()=>{ids.forEach((id,i)=>document.getElementById(id).value=defaults[i]);paused=false;lab.classList.remove('paused');document.getElementById('pause').textContent='توقف حرکت';apply()};
-
-const newSaveBtn=document.getElementById('newSaveBtn');
-newSaveBtn.addEventListener('click',()=>{if(newSaveBtn.disabled)return;newSaveBtn.disabled=true;newSaveBtn.textContent='در حال ذخیره…';const s=document.createElement('span');s.className='new-arc';s.style.cssText='display:inline-block;width:14px;height:14px;border-width:2px;vertical-align:middle;margin-left:7px';newSaveBtn.prepend(s);setTimeout(()=>{newSaveBtn.disabled=false;newSaveBtn.textContent='نمایش دکمه در حالت ذخیره'},1400)});
-const newOverlay=document.getElementById('newDemoOverlay');
-document.getElementById('newOverlayBtn').addEventListener('click',()=>{newOverlay.classList.add('visible');setTimeout(()=>newOverlay.classList.remove('visible'),1600)});
-\napply();if('serviceWorker'in navigator&&location.protocol.startsWith('http'))navigator.serviceWorker.register('./sw.js').catch(()=>{});
-</script></body></html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#032E5C" />
+    <meta name="description" content="آزمایشگاه مستقل لودینگ LOGIRAN" />
+    <title>LOGIRAN | Loading Lab</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
